@@ -1,12 +1,393 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442 \u043D\u0438\u0445\u0443\u044F \u043D\u0435 \u043C\u043E\u0439\\CollegeSchedule\\CollegeSchedule\\MIddlewares\\ExceptionMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\services\\ischeduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\services\\ischeduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\dto\\schedulebydatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\dto\\schedulebydatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\dto\\lessondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\dto\\lessondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\dto\\lessonpartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\dto\\lessonpartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\weekday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\weekday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\studentgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\studentgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\speciality.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\speciality.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\lessongrouppart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\lessongrouppart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\lessontime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\lessontime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\models\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\models\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\collegeschedule.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\collegeschedule.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|c:\\users\\admin\\desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\collegeschedule\\collegeschedule\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65672783-5796-B23B-FD0F-B3816472FF89}|CollegeSchedule\\CollegeSchedule.csproj|solutionrelative:collegeschedule\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ScheduleService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Services\\ScheduleService.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Services\\ScheduleService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Services\\ScheduleService.cs",
+              "RelativeToolTip": "CollegeSchedule\\Services\\ScheduleService.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:12:09.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Program.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Program.cs",
+              "RelativeToolTip": "CollegeSchedule\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T18:02:27.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\.env",
+              "RelativeDocumentMoniker": "CollegeSchedule\\.env",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\.env",
+              "RelativeToolTip": "CollegeSchedule\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-14T16:09:36.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442 \u043D\u0438\u0445\u0443\u044F \u043D\u0435 \u043C\u043E\u0439\\CollegeSchedule\\CollegeSchedule\\MIddlewares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\\u043F\u0440\u043E\u0435\u043A\u0442 \u043D\u0438\u0445\u0443\u044F \u043D\u0435 \u043C\u043E\u0439\\CollegeSchedule\\CollegeSchedule\\MIddlewares\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442 \u043D\u0438\u0445\u0443\u044F \u043D\u0435 \u043C\u043E\u0439\\CollegeSchedule\\CollegeSchedule\\MIddlewares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\\u043F\u0440\u043E\u0435\u043A\u0442 \u043D\u0438\u0445\u0443\u044F \u043D\u0435 \u043C\u043E\u0439\\CollegeSchedule\\CollegeSchedule\\MIddlewares\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:22:36.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IScheduleService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Services\\IScheduleService.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Services\\IScheduleService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Services\\IScheduleService.cs",
+              "RelativeToolTip": "CollegeSchedule\\Services\\IScheduleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:11:18.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ScheduleController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Controllers\\ScheduleController.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Controllers\\ScheduleController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Controllers\\ScheduleController.cs",
+              "RelativeToolTip": "CollegeSchedule\\Controllers\\ScheduleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:18:55.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LessonPartDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\DTO\\LessonPartDto.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\DTO\\LessonPartDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\DTO\\LessonPartDto.cs",
+              "RelativeToolTip": "CollegeSchedule\\DTO\\LessonPartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:10:35.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LessonDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\DTO\\LessonDto.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\DTO\\LessonDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\DTO\\LessonDto.cs",
+              "RelativeToolTip": "CollegeSchedule\\DTO\\LessonDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:10:22.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ScheduleByDateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\DTO\\ScheduleByDateDto.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\DTO\\ScheduleByDateDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\DTO\\ScheduleByDateDto.cs",
+              "RelativeToolTip": "CollegeSchedule\\DTO\\ScheduleByDateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:10:10.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CollegeSchedule\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA0wC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:04:41.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Teacher.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:00:19.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Subject.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:00:08.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Weekday.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Weekday.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\Weekday.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Weekday.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\Weekday.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:00:29.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Schedule.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Schedule.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\Schedule.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Schedule.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\Schedule.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA0wDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:59:13.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StudentGroup.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\StudentGroup.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\StudentGroup.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\StudentGroup.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\StudentGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:59:47.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Speciality.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Speciality.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\Speciality.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Speciality.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\Speciality.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:59:29.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LessonGroupPart.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\LessonGroupPart.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\LessonGroupPart.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\LessonGroupPart.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\LessonGroupPart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:58:41.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LessonTime.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\LessonTime.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\LessonTime.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\LessonTime.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\LessonTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:58:59.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Building.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Building.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\Building.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Building.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\Building.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:58:06.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Classroom.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Classroom.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Models\\Classroom.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Models\\Classroom.cs",
+              "RelativeToolTip": "CollegeSchedule\\Models\\Classroom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:58:25.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CollegeSchedule",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\CollegeSchedule.csproj",
+              "RelativeDocumentMoniker": "CollegeSchedule\\CollegeSchedule.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\CollegeSchedule.csproj",
+              "RelativeToolTip": "CollegeSchedule\\CollegeSchedule.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-14T15:56:26.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "CollegeSchedule\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u0438\u0442\u043E\u043D\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F\\01.01\\CollegeSchedule\\CollegeSchedule\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "CollegeSchedule\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T18:02:47.211Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
