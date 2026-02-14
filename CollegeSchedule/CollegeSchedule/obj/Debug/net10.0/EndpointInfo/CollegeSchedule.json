@@ -1,17 +1,9 @@
 {
-  "openapi": "3.1.1",
+  "openapi": "3.0.1",
   "info": {
-    "title": "CollegeSchedule | v1",
-    "version": "1.0.0"
+    "title": "CollegeSchedule",
+    "version": "1.0"
   },
-  "servers": [
-    {
-      "url": "https://localhost:7174"
-    },
-    {
-      "url": "http://localhost:5272"
-    }
-  ],
   "paths": {
     "/api/schedule/group/{groupId}": {
       "get": {
@@ -108,37 +100,21 @@
             "format": "date"
           },
           "temperatureC": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
+            "type": "integer",
             "format": "int32"
           },
           "temperatureF": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
-            "format": "int32"
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
           },
           "summary": {
-            "type": [
-              "null",
-              "string"
-            ]
+            "type": "string",
+            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       }
     }
-  },
-  "tags": [
-    {
-      "name": "Schedule"
-    },
-    {
-      "name": "WeatherForecast"
-    }
-  ]
+  }
 }
